@@ -1,0 +1,85 @@
+﻿@using _16Clothing.Models
+@model List<Product>
+
+
+
+ <!-- Begin Page Content -->
+<div class="container-fluid">
+
+    <!-- Page Heading -->
+    <h1 class="h3 mb-2 text-gray-800">Tables</h1>
+    <p class="mb-4">
+        DataTables is a third party plugin that is used to generate the demo table below.
+        For more information about DataTables, please visit the <a target="_blank"
+                                                                   href="https://datatables.net">official DataTables documentation</a>.
+    </p>
+
+    <!-- DataTales Example -->
+    <div class="card shadow mb-4">
+        
+
+        <div class="card-header py-3">
+            <h6 class="m-0 font-weight-bold text-primary">DataTables Example</h6>
+        </div>
+        <div class="card-body">
+            <a asp-action="Create" class="btn btn-outline-success">
+                Add Product
+
+            </a>
+            <div class="table-responsive">
+                <table class="table table-bordered" id="dataTable" width="100%" cellspacing="0">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Descripton</th>
+                            <th>Image</th>
+                            <th>Price</th>
+                            <th>Actions</th>
+                           
+                        </tr>
+                    </thead>
+                 
+                    <tbody>
+                       
+
+                            @foreach (Product product in Model)
+                            {
+                                <tr>
+                                <th>@product.Name</th>
+                                <th>@product.Description</th>
+                                <th>
+                                    <img class="img-fluid px-3 px-sm-4 mt-3 mb-4" style="width:200px;height:200px ;object-fit:cover "
+                                         src="~/assets/images/@product.ImageUrl" alt="...">
+                                </th>
+                                <th>@product.Price</th>
+                                <th>
+                                    <a asp-area="Admin" asp-controller="Product" asp-action="Update" asp-route-id="@product.Id" class="btn btn-outline-primary">
+                                        Update
+
+                                    </a>
+                                    <a asp-action="Delete" asp-route-id="@product.Id" class="btn btn-outline-danger">
+                                        Delete
+
+                                    </a>
+
+                                </th>
+
+
+
+                                </tr>
+                               
+                            }
+
+                       
+                        
+
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+</div>
+<!-- /.container-fluid -->
+</div>
+<!-- End of Main Content -->

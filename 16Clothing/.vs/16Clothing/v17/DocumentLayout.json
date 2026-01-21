@@ -1,0 +1,150 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\Ticket16clothing\\16Clothing\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4D26B188-A82F-4179-A55F-7F12E36D2EE9}|16Clothing\\16Clothing.csproj|c:\\users\\user\\desktop\\ticket16clothing\\16clothing\\16clothing\\utilities\\extentions\\validator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D26B188-A82F-4179-A55F-7F12E36D2EE9}|16Clothing\\16Clothing.csproj|solutionrelative:16clothing\\utilities\\extentions\\validator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D26B188-A82F-4179-A55F-7F12E36D2EE9}|16Clothing\\16Clothing.csproj|c:\\users\\user\\desktop\\ticket16clothing\\16clothing\\16clothing\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D26B188-A82F-4179-A55F-7F12E36D2EE9}|16Clothing\\16Clothing.csproj|solutionrelative:16clothing\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D26B188-A82F-4179-A55F-7F12E36D2EE9}|16Clothing\\16Clothing.csproj|c:\\users\\user\\desktop\\ticket16clothing\\16clothing\\16clothing\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D26B188-A82F-4179-A55F-7F12E36D2EE9}|16Clothing\\16Clothing.csproj|solutionrelative:16clothing\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D26B188-A82F-4179-A55F-7F12E36D2EE9}|16Clothing\\16Clothing.csproj|c:\\users\\user\\desktop\\ticket16clothing\\16clothing\\16clothing\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D26B188-A82F-4179-A55F-7F12E36D2EE9}|16Clothing\\16Clothing.csproj|solutionrelative:16clothing\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D26B188-A82F-4179-A55F-7F12E36D2EE9}|16Clothing\\16Clothing.csproj|c:\\users\\user\\desktop\\ticket16clothing\\16clothing\\16clothing\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D26B188-A82F-4179-A55F-7F12E36D2EE9}|16Clothing\\16Clothing.csproj|solutionrelative:16clothing\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D26B188-A82F-4179-A55F-7F12E36D2EE9}|16Clothing\\16Clothing.csproj|c:\\users\\user\\desktop\\ticket16clothing\\16clothing\\16clothing\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4D26B188-A82F-4179-A55F-7F12E36D2EE9}|16Clothing\\16Clothing.csproj|solutionrelative:16clothing\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D26B188-A82F-4179-A55F-7F12E36D2EE9}|16Clothing\\16Clothing.csproj|c:\\users\\user\\desktop\\ticket16clothing\\16clothing\\16clothing\\viewmodels\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D26B188-A82F-4179-A55F-7F12E36D2EE9}|16Clothing\\16Clothing.csproj|solutionrelative:16clothing\\viewmodels\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D26B188-A82F-4179-A55F-7F12E36D2EE9}|16Clothing\\16Clothing.csproj|c:\\users\\user\\desktop\\ticket16clothing\\16clothing\\16clothing\\viewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D26B188-A82F-4179-A55F-7F12E36D2EE9}|16Clothing\\16Clothing.csproj|solutionrelative:16clothing\\viewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Validator.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Ticket16clothing\\16Clothing\\16Clothing\\Utilities\\Extentions\\Validator.cs",
+              "RelativeDocumentMoniker": "16Clothing\\Utilities\\Extentions\\Validator.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Ticket16clothing\\16Clothing\\16Clothing\\Utilities\\Extentions\\Validator.cs",
+              "RelativeToolTip": "16Clothing\\Utilities\\Extentions\\Validator.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T23:24:24.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Ticket16clothing\\16Clothing\\16Clothing\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "16Clothing\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Ticket16clothing\\16Clothing\\16Clothing\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "16Clothing\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAADwvz0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T21:46:05.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Ticket16clothing\\16Clothing\\16Clothing\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "16Clothing\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Ticket16clothing\\16Clothing\\16Clothing\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "16Clothing\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T21:45:59.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Ticket16clothing\\16Clothing\\16Clothing\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "16Clothing\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Ticket16clothing\\16Clothing\\16Clothing\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "16Clothing\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA6wAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T21:45:51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Ticket16clothing\\16Clothing\\16Clothing\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "16Clothing\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Ticket16clothing\\16Clothing\\16Clothing\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "16Clothing\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAAAEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T21:45:15.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Ticket16clothing\\16Clothing\\16Clothing\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "16Clothing\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Ticket16clothing\\16Clothing\\16Clothing\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "16Clothing\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-20T21:43:59.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegisterVM.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Ticket16clothing\\16Clothing\\16Clothing\\ViewModels\\RegisterVM.cs",
+              "RelativeDocumentMoniker": "16Clothing\\ViewModels\\RegisterVM.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Ticket16clothing\\16Clothing\\16Clothing\\ViewModels\\RegisterVM.cs",
+              "RelativeToolTip": "16Clothing\\ViewModels\\RegisterVM.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T21:43:17.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginVM.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Ticket16clothing\\16Clothing\\16Clothing\\ViewModels\\LoginVM.cs",
+              "RelativeDocumentMoniker": "16Clothing\\ViewModels\\LoginVM.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Ticket16clothing\\16Clothing\\16Clothing\\ViewModels\\LoginVM.cs",
+              "RelativeToolTip": "16Clothing\\ViewModels\\LoginVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T21:43:03.304Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

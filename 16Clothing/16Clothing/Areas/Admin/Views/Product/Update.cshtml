@@ -1,0 +1,36 @@
+﻿@using _16Clothing.Areas.Admin.ViewModels.Product
+@model UpdateProductVM
+
+
+
+<div class="container">
+
+    <form method="post" enctype="multipart/form-data">
+        <div class="mb-3">
+            <label asp-for="Name" class="form-label">Name</label>
+            <input asp-for="Name" class="form-control">
+            <span asp-validation-for="Name" style="color:red"></span>
+        </div>
+        <div class="mb-3">
+            <label asp-for="Price" class="form-label">Price</label>
+            <input asp-for="Price" class="form-control">
+            <span asp-validation-for="Price" style="color:red"></span>
+        </div>
+        <div class="mb-3">
+            <label asp-for="Description" class="form-label">Description</label>
+            <input asp-for="Description" class="form-control">
+            <span asp-validation-for="Name" style="color:red"></span>
+        </div>
+        <div class="mb-3">
+            <label asp-for="Photo" class="form-label">Photo</label>
+            <input asp-for="Photo" class="form-control">
+            <span asp-validation-for="Photo" style="color:red"></span>
+        </div>
+
+
+        <button asp-action="Update" type="submit" class="btn btn-outline-primary">Submit</button>
+        <button asp-action="Index" type="submit" class="btn btn-outline-dark">Cancel</button>
+
+    </form>
+
+</div>
